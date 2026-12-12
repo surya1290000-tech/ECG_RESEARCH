@@ -31,3 +31,7 @@ The following digests identify the historical guides, archived plans and indepen
 - Final ablation wave — 6494da9c11067ea52da248dc895164b33ffe4cfa2fb1c269f5ffc69da56a603b
 
 The recovered core report matched its independently supplied digest. For the ablations, external authentication was author-attested. The first four wave digests matched the final predecessor registry. The final digest was reproduced locally from the preserved bytes and sidecar. An independently supplied final root digest is unavailable.
+
+## Full historical guides
+
+The full saved guide texts are available in [kaggle_historical_guides](kaggle_historical_guides/). Each copy has an archival notice and original SHA-256. A private Kaggle account identifier was replaced by a placeholder where present. They contain historical training and recovery commands and do not authorize execution.
