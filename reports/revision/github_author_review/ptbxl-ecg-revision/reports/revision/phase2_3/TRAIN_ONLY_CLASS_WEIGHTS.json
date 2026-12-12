@@ -1,0 +1,36 @@
+{
+  "source": "authenticated training cache Y only; no validation/test labels",
+  "cache_sha256": "ce606e9b64a44914584f5576ffbe7742bdb109371277612b62bcb656dbc515d6",
+  "training_records": 17084,
+  "class_order": [
+    "NORM",
+    "STTC",
+    "CD",
+    "MI",
+    "HYP"
+  ],
+  "positive_counts": [
+    7596.0,
+    4186.0,
+    3907.0,
+    4379.0,
+    2119.0
+  ],
+  "negative_counts": [
+    9488.0,
+    12898.0,
+    13177.0,
+    12705.0,
+    14965.0
+  ],
+  "pos_weight_float32": [
+    1.2490785121917725,
+    3.0812230110168457,
+    3.372664451599121,
+    2.9013473987579346,
+    7.062293529510498
+  ],
+  "formula": "(N_train - positive_count) / positive_count",
+  "inference_executed": false,
+  "training_executed": false
+}

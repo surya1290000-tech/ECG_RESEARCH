@@ -1,0 +1,20 @@
+{
+  "cpu_analysis": {
+    "python": "3.11.9",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "kaggle_preflight_author_recovered": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "wfdb": "5.14.0",
+    "physionet": "0.11.0",
+    "hardware": "2 x NVIDIA T4"
+  },
+  "limitation": "Kaggle versions describe the recorded preflight. A per-run container image digest and full dependency lock have not been established."
+}

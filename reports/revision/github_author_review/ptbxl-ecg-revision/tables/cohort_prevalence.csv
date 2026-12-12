@@ -1,0 +1,21 @@
+partition,records,patients,class,positive,percent,provenance
+train,17084,14823,NORM,7596,44.462655,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+train,17084,14823,STTC,4186,24.502458,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+train,17084,14823,CD,3907,22.869351,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+train,17084,14823,MI,4379,25.63217,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+train,17084,14823,HYP,2119,12.403418,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+validation,2146,1917,NORM,955,44.501398,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+validation,2146,1917,STTC,528,24.603914,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+validation,2146,1917,CD,495,23.06617,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+validation,2146,1917,MI,540,25.163094,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+validation,2146,1917,HYP,268,12.48835,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+historical_test_summary,2158,1877,NORM,963,44.624652,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+historical_test_summary,2158,1877,STTC,521,24.142725,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+historical_test_summary,2158,1877,CD,496,22.984245,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+historical_test_summary,2158,1877,MI,550,25.486562,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+historical_test_summary,2158,1877,HYP,262,12.140871,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+retained,21388,18617,NORM,9514,44.482888,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+retained,21388,18617,STTC,5235,24.476342,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+retained,21388,18617,CD,4898,22.900692,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+retained,21388,18617,MI,5469,25.570413,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
+retained,21388,18617,HYP,2649,12.38545,phase1/DATASET_INTEGRITY_REPORT.md; no new dataset read
