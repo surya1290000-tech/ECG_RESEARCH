@@ -1,0 +1,30 @@
+{
+  "manifest_name": "core_batch2_reference_models",
+  "approval_status": "APPROVED_CORE",
+  "paired_counterbalance": true,
+  "description": "Approved Core Runs 11-20: Reference Architectures (XResNet1D and InceptionTime1D) 5-seed equal-budget 20-epoch runs using canonical seeds [42, 123, 2024, 3407, 7777] with Ep 5/7 snapshots and list-position GPU counterbalancing.",
+  "common": {
+    "epochs": 20,
+    "batch_size": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": "none",
+    "norm_mode": "per_record_zscore",
+    "loss_mode": "bce",
+    "cpu_threads_per_worker": 2,
+    "io_workers": 4,
+    "snapshot_epochs": "5,7"
+  },
+  "jobs": [
+    {"run_id": "ref_xresnet_s42", "model": "xresnet1d", "seed": 42, "shared_perm_group": 42},
+    {"run_id": "ref_inception_s42", "model": "inceptiontime1d", "seed": 42, "shared_perm_group": 42},
+    {"run_id": "ref_xresnet_s123", "model": "xresnet1d", "seed": 123, "shared_perm_group": 123},
+    {"run_id": "ref_inception_s123", "model": "inceptiontime1d", "seed": 123, "shared_perm_group": 123},
+    {"run_id": "ref_xresnet_s2024", "model": "xresnet1d", "seed": 2024, "shared_perm_group": 2024},
+    {"run_id": "ref_inception_s2024", "model": "inceptiontime1d", "seed": 2024, "shared_perm_group": 2024},
+    {"run_id": "ref_xresnet_s3407", "model": "xresnet1d", "seed": 3407, "shared_perm_group": 3407},
+    {"run_id": "ref_inception_s3407", "model": "inceptiontime1d", "seed": 3407, "shared_perm_group": 3407},
+    {"run_id": "ref_xresnet_s7777", "model": "xresnet1d", "seed": 7777, "shared_perm_group": 7777},
+    {"run_id": "ref_inception_s7777", "model": "inceptiontime1d", "seed": 7777, "shared_perm_group": 7777}
+  ]
+}

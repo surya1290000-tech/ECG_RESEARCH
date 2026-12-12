@@ -1,0 +1,30 @@
+{
+  "manifest_name": "core_batch1_ecgresnet_paired",
+  "approval_status": "APPROVED_CORE",
+  "paired_counterbalance": true,
+  "description": "Approved Core Runs 1-10: Equal-Budget (20 epochs, Ep-5 snapshot) 5-seed paired ECGResNet-GAP vs ECGResNet-Attention using canonical seeds [42, 123, 2024, 3407, 7777], list-position GPU counterbalancing, shared initial backbone+classifier weights, and shared epoch permutations.",
+  "common": {
+    "epochs": 20,
+    "batch_size": 16,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": "none",
+    "norm_mode": "per_record_zscore",
+    "loss_mode": "bce",
+    "cpu_threads_per_worker": 2,
+    "io_workers": 4,
+    "snapshot_epochs": "5"
+  },
+  "jobs": [
+    {"run_id": "core_gap_s42", "model": "ecg_resnet_gap", "seed": 42, "use_paired_ecgresnet_init": true, "shared_perm_group": 42},
+    {"run_id": "core_attn_s42", "model": "ecg_resnet_attention", "seed": 42, "use_paired_ecgresnet_init": true, "shared_perm_group": 42},
+    {"run_id": "core_gap_s123", "model": "ecg_resnet_gap", "seed": 123, "use_paired_ecgresnet_init": true, "shared_perm_group": 123},
+    {"run_id": "core_attn_s123", "model": "ecg_resnet_attention", "seed": 123, "use_paired_ecgresnet_init": true, "shared_perm_group": 123},
+    {"run_id": "core_gap_s2024", "model": "ecg_resnet_gap", "seed": 2024, "use_paired_ecgresnet_init": true, "shared_perm_group": 2024},
+    {"run_id": "core_attn_s2024", "model": "ecg_resnet_attention", "seed": 2024, "use_paired_ecgresnet_init": true, "shared_perm_group": 2024},
+    {"run_id": "core_gap_s3407", "model": "ecg_resnet_gap", "seed": 3407, "use_paired_ecgresnet_init": true, "shared_perm_group": 3407},
+    {"run_id": "core_attn_s3407", "model": "ecg_resnet_attention", "seed": 3407, "use_paired_ecgresnet_init": true, "shared_perm_group": 3407},
+    {"run_id": "core_gap_s7777", "model": "ecg_resnet_gap", "seed": 7777, "use_paired_ecgresnet_init": true, "shared_perm_group": 7777},
+    {"run_id": "core_attn_s7777", "model": "ecg_resnet_attention", "seed": 7777, "use_paired_ecgresnet_init": true, "shared_perm_group": 7777}
+  ]
+}

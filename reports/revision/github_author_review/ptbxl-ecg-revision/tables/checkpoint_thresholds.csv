@@ -1,0 +1,41 @@
+Configuration,Seed,Checkpoint,Epoch,NORM,STTC,CD,MI,HYP
+ECGResNet-GAP,42,Selected,18,0.41,0.41,0.46,0.27,0.28
+ECGResNet-GAP,123,Selected,14,0.58,0.44,0.37,0.25,0.29
+ECGResNet-GAP,2024,Selected,18,0.37,0.37,0.31,0.29,0.30
+ECGResNet-GAP,3407,Selected,19,0.46,0.37,0.53,0.38,0.22
+ECGResNet-GAP,7777,Selected,20,0.38,0.36,0.67,0.49,0.21
+ECGResNet-Attention,42,Selected,17,0.43,0.48,0.37,0.30,0.26
+ECGResNet-Attention,123,Selected,16,0.41,0.36,0.46,0.32,0.24
+ECGResNet-Attention,2024,Selected,19,0.40,0.45,0.37,0.31,0.26
+ECGResNet-Attention,3407,Selected,20,0.48,0.29,0.36,0.31,0.21
+ECGResNet-Attention,7777,Selected,20,0.41,0.45,0.58,0.44,0.32
+XResNet1D,42,Selected,13,0.45,0.41,0.48,0.35,0.26
+XResNet1D,123,Selected,20,0.38,0.25,0.31,0.62,0.22
+XResNet1D,2024,Selected,18,0.49,0.44,0.30,0.31,0.19
+XResNet1D,3407,Selected,20,0.63,0.34,0.45,0.22,0.18
+XResNet1D,7777,Selected,20,0.30,0.43,0.54,0.50,0.21
+InceptionTime1D,42,Selected,17,0.43,0.30,0.30,0.56,0.26
+InceptionTime1D,123,Selected,18,0.56,0.23,0.30,0.23,0.27
+InceptionTime1D,2024,Selected,19,0.47,0.36,0.29,0.26,0.19
+InceptionTime1D,3407,Selected,20,0.44,0.36,0.47,0.24,0.24
+InceptionTime1D,7777,Selected,20,0.33,0.38,0.53,0.49,0.28
+ECGResNet-GMP,42,Selected,18,0.51,0.43,0.58,0.27,0.34
+ECGResNet-GMP,123,Selected,18,0.60,0.31,0.36,0.28,0.20
+ECGResNet-GMP,2024,Selected,18,0.33,0.49,0.22,0.31,0.24
+ECGResNet-GMP,3407,Selected,16,0.45,0.32,0.43,0.44,0.18
+ECGResNet-GMP,7777,Selected,20,0.38,0.40,0.45,0.50,0.33
+Fixed-mV Attention,42,Selected,18,0.42,0.41,0.48,0.37,0.24
+Fixed-mV Attention,123,Selected,18,0.48,0.29,0.28,0.37,0.32
+Fixed-mV Attention,2024,Selected,17,0.55,0.39,0.39,0.24,0.26
+Fixed-mV Attention,3407,Selected,20,0.61,0.33,0.41,0.28,0.32
+Fixed-mV Attention,7777,Selected,20,0.43,0.54,0.65,0.24,0.39
+ECGResNet-GAP,42,Exact epoch 5,5,0.37,0.28,0.42,0.35,0.25
+ECGResNet-GAP,123,Exact epoch 5,5,0.51,0.34,0.28,0.31,0.33
+ECGResNet-GAP,2024,Exact epoch 5,5,0.39,0.34,0.33,0.35,0.23
+ECGResNet-GAP,3407,Exact epoch 5,5,0.31,0.30,0.80,0.26,0.27
+ECGResNet-GAP,7777,Exact epoch 5,5,0.53,0.39,0.32,0.22,0.22
+ECGResNet-Attention,42,Exact epoch 5,5,0.20,0.39,0.60,0.41,0.32
+ECGResNet-Attention,123,Exact epoch 5,5,0.59,0.38,0.23,0.32,0.23
+ECGResNet-Attention,2024,Exact epoch 5,5,0.56,0.23,0.37,0.33,0.23
+ECGResNet-Attention,3407,Exact epoch 5,5,0.32,0.32,0.69,0.35,0.21
+ECGResNet-Attention,7777,Exact epoch 5,5,0.54,0.39,0.23,0.32,0.26

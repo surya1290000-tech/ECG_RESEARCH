@@ -1,0 +1,4 @@
+variant,control,metric,seed_sd,exact_sign_flip_p,observed,requested,valid,confidence,ci_low,ci_high,status,interpretation
+GMP,Attention_control,macro_auroc,0.003179401528361852,0.0625,-0.006685835245254923,2000,2000,0.95,-0.0095126831886086,-0.0037285170412802195,estimable,reviewer-direct pooling comparison; descriptive selection-biased Fold9
+GMP,Attention_control,macro_ap,0.0037728955950861614,0.0625,-0.013615969894400193,2000,2000,0.95,-0.01963713273596915,-0.007545106561245888,estimable,reviewer-direct pooling comparison; descriptive selection-biased Fold9
+GMP,Attention_control,macro_f1,0.006521375711099719,0.0625,-0.009424409577778436,2000,2000,0.95,-0.015513559236441987,-0.00377064710035489,estimable,reviewer-direct pooling comparison; descriptive selection-biased Fold9

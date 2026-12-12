@@ -1,0 +1,64 @@
+{
+  "dataset": "PTB-XL v1.0.3",
+  "sample_rate_hz": 100,
+  "input_shape": [
+    12,
+    1000
+  ],
+  "target_order": [
+    "NORM",
+    "STTC",
+    "CD",
+    "MI",
+    "HYP"
+  ],
+  "folds": {
+    "training": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "validation": [
+      9
+    ],
+    "reserved_test": [
+      10
+    ]
+  },
+  "seeds": [
+    42,
+    123,
+    2024,
+    3407,
+    7777
+  ],
+  "epochs_per_run": 20,
+  "checkpoint_selection": "Highest Fold 9 macro-AUROC",
+  "thresholds": {
+    "metric": "per-class F1",
+    "partition": "Fold 9",
+    "grid": [
+      0.05,
+      0.95,
+      0.01
+    ],
+    "positive_rule": "p >= threshold",
+    "tie": "keep first maximum",
+    "no_positive_fallback": 0.5
+  },
+  "authorization": {
+    "training": false,
+    "inference": false,
+    "fold10": false,
+    "external": false,
+    "profiling": false
+  },
+  "core_plan_sha256": "f2b3646291f965b13a1694dc28a599dff687ac92e188586635dc4305ae2d9d3e",
+  "ablation_child_plan_sha256": "1b397dbc31297e705e67cc478b163c7b4a17fbb8ff88a0e3be0d081629b94cda",
+  "weighted_bce": "cancelled"
+}
