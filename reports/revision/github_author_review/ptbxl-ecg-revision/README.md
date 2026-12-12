@@ -20,12 +20,12 @@ The historical benchmark has separate single-run results and training budgets. T
 
 - `configs/completed_runs.csv` records the completed runs and optimizer settings.
 - `configs/revision_protocol.json` records the partition, class order and threshold policy.
-- `manifests/checkpoint_bindings.csv` describes 30 selected and 10 exact epoch-5 checkpoint entries. Actual checkpoints and predictions require a separate release decision.
+- `manifests/checkpoint_bindings.csv` describes 30 selected and 10 exact epoch-5 checkpoint entries. The matching Fold 9 prediction files are available in `artifacts/fold9_predictions/`. Checkpoints are being prepared separately.
 - `tables/` contains aggregate results, thresholds, training histories and paired statistics.
 - `KAGGLE_EXECUTION.md` explains the relationship between historical execution guides and verified run evidence.
 
 Thresholds maximize per-class F1 on Fold 9 over 0.05–0.95 in steps of 0.01. The prediction rule is probability greater than or equal to threshold. Ties keep the first maximum. The fallback is 0.50 for a class without positive validation records.
 
-Run `python review_results.py` to check candidate file hashes and recalculate the bundled five-seed summary from per-seed metrics. The optional `replay_paired_fold9.py` requires separately supplied authenticated Fold 9 predictions and PTB-XL metadata. Use `python replay_paired_fold9.py --help` for its inputs.
+Run `python review_results.py` to check candidate file hashes and recalculate the bundled five-seed summary from per-seed metrics. The optional `replay_paired_fold9.py` uses the supplied authenticated Fold 9 predictions and requires separately obtained PTB-XL metadata. Use `python replay_paired_fold9.py --help` for its inputs.
 
 The historical training code and controller functions can start training. Their inclusion documents the completed work and grants no current training authorization. All remaining training was cancelled. The recorded software versions and known environment limitations are in `configs/recorded_environments.json`. The code's license and third-party provenance require author review before public release.
