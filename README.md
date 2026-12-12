@@ -1,5 +1,8 @@
 # ECG Classification on PTB-XL: A Controlled Evaluation of Temporal Aggregation Strategies
 
+> **Scientific Reports revision (five-seed study):** The updated code, configurations, threshold tables, Fold 9 validation summaries, historical Kaggle guides and redacted notebook are available in the [revision reproducibility folder](reports/revision/github_author_review/ptbxl-ecg-revision/README.md). Those results are selection-biased Fold 9 validation estimates. The new checkpoints have not been evaluated on Fold 10. The remainder of this README describes the earlier historical benchmark and its checkpoints.
+
+
 This repository contains the complete source code, trained model checkpoints, evaluation pipelines, and frozen research artifacts for a systematic comparison of deep learning architectures for 12-lead ECG classification on the PTB-XL v1.0.3 dataset.
 
 The central research question is whether replacing Global Average Pooling (GAP) with a lightweight learned temporal attention pooling mechanism produces a measurable and statistically significant improvement on a patient-isolated multi-label classification benchmark.

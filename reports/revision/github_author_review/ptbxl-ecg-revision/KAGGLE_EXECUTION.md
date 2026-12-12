@@ -1,6 +1,6 @@
 # Historical execution sequence
 
-The saved guides describe a workflow. The run commands, completion markers, histories and recovered bundle digests establish which jobs finished. No executed notebook export was authenticated for these revision runs. The guide text has been condensed here to omit private mount locations, recovery recipes and live launch cells.
+The saved guides describe a workflow. The run commands, completion markers, histories and recovered bundle digests establish which jobs finished. A subsequently obtained notebook export contains saved outputs matching all five ablation-wave hashes. Its core cells have no saved execution outputs in that export. A redacted code-only copy is available with the historical guides. The guide text has been condensed here to omit private mount locations, recovery recipes and live launch cells.
 
 | Saved guide | How it relates to the evidence | Training-capable cell (archival only) |
 |---|---|---|
@@ -31,3 +31,11 @@ The following digests identify the historical guides, archived plans and indepen
 - Final ablation wave — 6494da9c11067ea52da248dc895164b33ffe4cfa2fb1c269f5ffc69da56a603b
 
 The recovered core report matched its independently supplied digest. For the ablations, external authentication was author-attested. The first four wave digests matched the final predecessor registry. The final digest was reproduced locally from the preserved bytes and sidecar. An independently supplied final root digest is unavailable.
+
+## Full historical guides
+
+The full saved guide texts are available in [kaggle_historical_guides](kaggle_historical_guides/). Each copy has an archival notice and original SHA-256. A private Kaggle account identifier was replaced by a placeholder where present. They contain historical training and recovery commands and do not authorize execution.
+
+## Recovered notebook export
+
+[Historical redacted notebook](kaggle_historical_guides/ecg_revision_historical_redacted.ipynb) contains the saved source cells with outputs and private Kaggle metadata removed. Its first markdown cell documents the changes and original SHA-256. Do not execute its training, recovery, GPU or inference cells. The original local export includes outputs whose five ablation-wave hashes match the stage-one audit. Core cell execution is not established by those outputs.
