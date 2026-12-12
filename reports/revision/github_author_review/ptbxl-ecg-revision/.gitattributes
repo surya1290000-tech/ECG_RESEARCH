@@ -1,0 +1,2 @@
+# Checkpoints are stored as ordinary Git blobs in this release.
+*.pth -filter -diff -merge -text

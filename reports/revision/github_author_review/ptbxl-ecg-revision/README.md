@@ -20,7 +20,7 @@ The historical benchmark has separate single-run results and training budgets. T
 
 - `configs/completed_runs.csv` records the completed runs and optimizer settings.
 - `configs/revision_protocol.json` records the partition, class order and threshold policy.
-- `manifests/checkpoint_bindings.csv` describes 30 selected and 10 exact epoch-5 checkpoint entries. The matching Fold 9 prediction files are available in `artifacts/fold9_predictions/`. Checkpoints are being prepared separately.
+- `manifests/checkpoint_bindings.csv` describes 30 selected and 10 exact epoch-5 checkpoint entries. The matching Fold 9 prediction files are available in `artifacts/fold9_predictions/` and checkpoints are in `artifacts/checkpoints/`. Their SHA-256 values are listed in `artifacts/CHECKPOINTS.sha256` and `manifests/checkpoint_bindings.csv`. Checkpoints are stored as ordinary Git files and add approximately 600 MiB to a full clone. Load checkpoints only from a trusted source.
 - `tables/` contains aggregate results, thresholds, training histories and paired statistics.
 - `KAGGLE_EXECUTION.md` explains the relationship between historical execution guides and verified run evidence.
 
